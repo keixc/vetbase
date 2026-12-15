@@ -1,0 +1,8 @@
+title: VetBase
+description: Ветеринарная база знаний
+baseurl: "/vetbase"
+url: "https://keixc.github.io"
+
+theme: jekyll-theme-minimal
+
+markdown: kramdown
