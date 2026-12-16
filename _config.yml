@@ -3,6 +3,6 @@ description: Ветеринарная база знаний
 baseurl: "/vetbase"
 url: "https://keixc.github.io"
 
-theme: just-the-docs
+remote_theme: just-the-docs/just-the-docs
 
 markdown: kramdown
