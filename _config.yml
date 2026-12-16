@@ -5,4 +5,12 @@ url: "https://keixc.github.io"
 
 remote_theme: just-the-docs/just-the-docs
 
+# Оглавление статей
+heading_anchors: true
+
+# Настройки Just the Docs
+just_the_docs:
+  navigation:
+    show_toc: true
+
 markdown: kramdown
